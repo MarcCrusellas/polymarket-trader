@@ -1,0 +1,26 @@
+groups:
+  - name: trading_alerts
+    rules:
+      - alert: HighLatency
+        expr: engine_order_latency_ms > 500
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Order latency above 500ms"
+
+      - alert: DailyLossNearing
+        expr: engine_daily_loss_usdc > 400
+        for: 0m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Daily loss approaching hard stop ($500)"
+
+      - alert: WsFeedDisconnected
+        expr: up{job="rust-engine"} == 0
+        for: 30s
+        labels:
+          severity: critical
+        annotations:
+          summary: "Rust engine unreachable"

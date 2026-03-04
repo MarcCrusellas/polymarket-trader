@@ -1,0 +1,31 @@
+# Secrets
+.env
+*.pem
+*.key
+
+# Rust
+rust-engine/target/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+python-brain/data/*.duckdb
+python-brain/models/artifacts/
+
+# Angular
+dashboard/node_modules/
+dashboard/dist/
+dashboard/.angular/
+
+# Backtest outputs
+backtest/results/
+backtest/notebooks/.ipynb_checkpoints/
+
+# Infra
+infra/grafana/data/
+
+# OS
+.DS_Store
+Thumbs.db

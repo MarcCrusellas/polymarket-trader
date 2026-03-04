@@ -1,0 +1,16 @@
+[package]
+name    = "ws-feed"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tokio             = { workspace = true }
+tokio-tungstenite = { workspace = true }
+serde             = { workspace = true }
+serde_json        = { workspace = true }
+redis             = { workspace = true }
+rust_decimal      = { workspace = true }
+tracing           = { workspace = true }
+anyhow            = { workspace = true }
+chrono            = { workspace = true }
+futures-util      = "0.3"
