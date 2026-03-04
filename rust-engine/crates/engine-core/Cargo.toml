@@ -19,3 +19,5 @@ chrono       = { workspace = true }
 polymarket-client = { path = "../polymarket-client" }
 risk-manager      = { path = "../risk-manager" }
 ws-feed           = { path = "../ws-feed" }
+tracing-subscriber = { workspace = true, features = ["env-filter"] }
+rust_decimal_macros = "1.40.0"
