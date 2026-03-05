@@ -6,4 +6,14 @@ export const routes: Routes = [
     loadComponent: () =>
       import('./features/dashboard/dashboard.component').then(m => m.DashboardComponent),
   },
+  {
+    path: 'positions',
+    loadComponent: () =>
+      import('./features/positions/positions.component').then(m => m.PositionsComponent),
+  },
+  {
+    path: 'history',
+    loadComponent: () =>
+      import('./features/history/history.component').then(m => m.HistoryComponent),
+  },
 ];
